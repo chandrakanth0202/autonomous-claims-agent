@@ -1,0 +1,19 @@
+Policy Number: POL12345
+Policyholder Name: Ramesh Kumar
+Effective Dates: 01-01-2024 to 01-01-2025
+
+Incident Date: 12-12-2024
+Incident Time: 10:30 AM
+Location: Hyderabad
+Description: Minor accident, no injuries reported.
+
+Claimant: Ramesh Kumar
+Contact Details: 9876543210
+
+Asset Type: Car
+Asset ID: CAR789
+Estimated Damage: 18000
+
+Claim Type: vehicle
+Attachments: photos
+Initial Estimate: 18000

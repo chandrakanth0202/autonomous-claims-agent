@@ -1,0 +1,16 @@
+{
+  "extractedFields": {
+    "policy_number": "POL12345",
+    "policyholder_name": "Ramesh Kumar",
+    "incident_date": "12-12-2024",
+    "location": "Hyderabad",
+    "description": "Minor accident, no injuries reported.",
+    "estimated_damage": "18000",
+    "claim_type": "vehicle",
+    "attachments": "photos",
+    "initial_estimate": "18000"
+  },
+  "missingFields": [],
+  "recommendedRoute": "Fast-track",
+  "reasoning": "Estimated damage below threshold"
+}
