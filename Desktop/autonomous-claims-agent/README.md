@@ -91,3 +91,65 @@ If none of the above conditions apply, the claim is routed to
   "recommendedRoute": "",
   "reasoning": ""
 }
+
+## Sample Output
+
+  {
+  "extractedFields": {
+    "policy_number": "POL12345",
+    "policyholder_name": "Ramesh Kumar",
+    "incident_date": "12-12-2024",
+    "location": "Hyderabad",
+    "description": "Minor accident, no injuries reported.",
+    "estimated_damage": "18000",
+    "claim_type": "vehicle",
+    "attachments": "photos",
+    "initial_estimate": "18000"
+  },
+  "missingFields": [],
+  "recommendedRoute": "Fast-track",
+  "reasoning": "Estimated damage below threshold"
+}
+
+# Tech Stack
+
+Language: Python 3
+Libraries:
+    pdfplumber – PDF text extraction
+    re (regex) – Field extraction
+    json – Structured output
+
+The routing engine is rule-based to ensure explainability and auditability,
+which is critical in insurance systems.
+
+
+# Project Structure
+
+autonomous-claims-agent/
+├── data/
+│   └── fnol_sample.txt
+├── src/
+│   ├── main.py
+│   ├── text_extractor.py
+│   ├── field_extractor.py
+│   ├── validator.py
+│   └── router.py
+├── output/
+│   └── result.json
+├── README.md
+└── requirements.txt
+
+## How to Run
+
+Step 1: Install Dependencies
+   pip install -r requirements.txt
+
+Step 2: Run the Application
+   cd src
+   python main.py ../data/fnol_sample.txt
+
+Step 3: View Results
+
+  JSON output is printed to the terminal
+  Result file is saved at:  output/result.json
+
